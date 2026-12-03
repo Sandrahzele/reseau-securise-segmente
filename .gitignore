@@ -1,0 +1,21 @@
+
+# Fichiers temporaires
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Sauvegardes
+*.backup
+*.old
+
+# Fichiers Windows
+Thumbs.db
+desktop.ini
+
+# Configuration des editeurs
+.vscode/
+.idea/
+
+# Fichiers temporaires Packet Tracer
+*.autosave
